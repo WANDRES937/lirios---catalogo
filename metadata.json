@@ -1,0 +1,8 @@
+{
+  "name": "Maison Ámbar — Perfumería & Accesorios",
+  "description": "Catálogo boutique para clientes y gestión integral de ventas por WhatsApp, inventario, contabilidad y sincronización con Google Sheets, Drive y Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
